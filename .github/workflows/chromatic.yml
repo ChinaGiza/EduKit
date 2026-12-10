@@ -11,4 +11,4 @@ jobs:
         with:
           node-version: 20
       - run: npm ci
-      - run: npx chromatic --project-token=${{secrets.CHROMATIC_TOKEN}}
+      - run: npx chromatic --project-token=${{ secrets.CHROMATIC_TOKEN }}
