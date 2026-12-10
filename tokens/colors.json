@@ -1,0 +1,37 @@
+{
+  "color": {
+    "primitive": {
+      "blue": {
+        "50": { "value": "#EEF3FF", "type": "color" },
+        "100": { "value": "#DCE6FF", "type": "color" },
+        "500": { "value": "#5878F5", "type": "color" },
+        "600": { "value": "#3F5FE5", "type": "color" },
+        "700": { "value": "#304AC0", "type": "color" }
+      },
+      "navy": {
+        "50": { "value": "#EFF2F8", "type": "color" },
+        "100": { "value": "#DCE2EF", "type": "color" },
+        "500": { "value": "#71809F", "type": "color" },
+        "700": { "value": "#3B4968", "type": "color" },
+        "900": { "value": "#182541", "type": "color" },
+        "950": { "value": "#101A30", "type": "color" }
+      },
+      "mint": {
+        "50": { "value": "#E5F8F1", "type": "color" },
+        "500": { "value": "#35B98A", "type": "color" },
+        "700": { "value": "#16825D", "type": "color" }
+      },
+      "amber": {
+        "50": { "value": "#FFF5DF", "type": "color" },
+        "500": { "value": "#E8A52B", "type": "color" },
+        "700": { "value": "#9B6410", "type": "color" }
+      },
+      "rose": {
+        "50": { "value": "#FFF0EF", "type": "color" },
+        "500": { "value": "#E46A68", "type": "color" },
+        "700": { "value": "#AA393A", "type": "color" }
+      },
+      "white": { "value": "#FFFFFF", "type": "color" }
+    }
+  }
+}

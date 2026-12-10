@@ -1,0 +1,33 @@
+{
+  "color": {
+    "semantic": {
+      "background": {
+        "default": { "value": "#F6F8FC", "type": "color" },
+        "surface": { "value": "{color.primitive.white}", "type": "color" },
+        "subtle": { "value": "{color.primitive.navy.50}", "type": "color" }
+      },
+      "text": {
+        "default": { "value": "{color.primitive.navy.900}", "type": "color" },
+        "muted": { "value": "{color.primitive.navy.500}", "type": "color" },
+        "inverse": { "value": "{color.primitive.white}", "type": "color" }
+      },
+      "border": { "default": { "value": "#DCE3EF", "type": "color" } },
+      "action": {
+        "primary": { "value": "{color.primitive.blue.600}", "type": "color" },
+        "primary-hover": { "value": "{color.primitive.blue.700}", "type": "color" },
+        "danger": { "value": "{color.primitive.rose.700}", "type": "color" }
+      },
+      "status": {
+        "info": { "value": "{color.primitive.blue.50}", "type": "color" },
+        "info-text": { "value": "{color.primitive.blue.700}", "type": "color" },
+        "success": { "value": "{color.primitive.mint.50}", "type": "color" },
+        "success-text": { "value": "{color.primitive.mint.700}", "type": "color" },
+        "warning": { "value": "{color.primitive.amber.50}", "type": "color" },
+        "warning-text": { "value": "{color.primitive.amber.700}", "type": "color" },
+        "error": { "value": "{color.primitive.rose.50}", "type": "color" },
+        "error-text": { "value": "{color.primitive.rose.700}", "type": "color" },
+        "overlay": { "value": "rgba(16, 26, 48, 0.48)", "type": "color" }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "motion": {
+    "duration": {
+      "fast": { "value": "140ms", "type": "duration" },
+      "base": { "value": "220ms", "type": "duration" },
+      "slow": { "value": "360ms", "type": "duration" }
+    },
+    "easing": { "standard": { "value": "cubic-bezier(.2,.8,.2,1)", "type": "cubicBezier" } }
+  }
+}

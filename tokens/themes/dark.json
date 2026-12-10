@@ -1,0 +1,33 @@
+{
+  "color": {
+    "semantic": {
+      "background": {
+        "default": { "value": "#101A30", "type": "color" },
+        "surface": { "value": "#182541", "type": "color" },
+        "subtle": { "value": "#202E4A", "type": "color" }
+      },
+      "text": {
+        "default": { "value": "#F4F6FC", "type": "color" },
+        "muted": { "value": "#A7B2CA", "type": "color" },
+        "inverse": { "value": "#101A30", "type": "color" }
+      },
+      "border": { "default": { "value": "#35425E", "type": "color" } },
+      "action": {
+        "primary": { "value": "#7690FF", "type": "color" },
+        "primary-hover": { "value": "#91A5FF", "type": "color" },
+        "danger": { "value": "#FF8D8A", "type": "color" }
+      },
+      "status": {
+        "info": { "value": "#263861", "type": "color" },
+        "info-text": { "value": "#BDD0FF", "type": "color" },
+        "success": { "value": "#173D35", "type": "color" },
+        "success-text": { "value": "#8DE5C8", "type": "color" },
+        "warning": { "value": "#4A3820", "type": "color" },
+        "warning-text": { "value": "#FFD27B", "type": "color" },
+        "error": { "value": "#4C292F", "type": "color" },
+        "error-text": { "value": "#FFB0AC", "type": "color" },
+        "overlay": { "value": "rgba(0, 0, 0, 0.68)", "type": "color" }
+      }
+    }
+  }
+}

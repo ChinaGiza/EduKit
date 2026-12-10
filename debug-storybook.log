@@ -1,0 +1,34 @@
+[21:51:56.014] [INFO] storybook v11.0.3
+[21:51:57.285] [DEBUG] Getting package.json info for C:/Users/Admin/package.json...
+[21:51:57.323] [ERROR] SB_CORE-SERVER_0002 (CriticalPresetLoadError): Storybook failed to load the following preset: @storybook/html-vite/preset.
+
+Please check whether your setup is correct, the Storybook dependencies (and their peer dependencies) are installed correctly and there are no package version clashes.
+
+If you believe this is a bug, please open an issue on Github.
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@storybook/html-vite' imported from C:\Users\Admin\node_modules\storybook\dist\_node-chunks\chunk-46XJQDJY.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:331:9)
+    at packageResolve (node:internal/modules/esm/resolve:784:25)
+    at moduleResolve (node:internal/modules/esm/resolve:873:18)
+    at defaultResolve (node:internal/modules/esm/resolve:1006:11)
+    at nextResolve (node:internal/modules/esm/hooks:785:28)
+    at AsyncLoaderHooksOnLoaderHookWorker.resolve (node:internal/modules/esm/hooks:269:30)
+    at MessagePort.handleMessage (node:internal/modules/esm/worker:251:24)
+    at [nodejs.internal.kHybridDispatch] (node:internal/event_target:848:20)
+    at MessagePort.<anonymous> (node:internal/per_context/messageport:23:28)
+
+More info: 
+
+    at loadPreset (file:///C:/Users/Admin/node_modules/storybook/dist/_node-chunks/chunk-D4UUND74.js:5943:13)
+    at async loadPresets (file:///C:/Users/Admin/node_modules/storybook/dist/_node-chunks/chunk-D4UUND74.js:5956:20)
+    at async getPresets (file:///C:/Users/Admin/node_modules/storybook/dist/_node-chunks/chunk-D4UUND74.js:5986:23)
+    at async buildDevStandalone (file:///C:/Users/Admin/node_modules/storybook/dist/core-server/index.js:6579:52)
+    at async withTelemetry (file:///C:/Users/Admin/node_modules/storybook/dist/_node-chunks/chunk-W7A4WDGI.js:3972:12)
+    at async dev (file:///C:/Users/Admin/node_modules/storybook/dist/bin/core.js:4172:3)
+    at async _Command.<anonymous> (file:///C:/Users/Admin/node_modules/storybook/dist/bin/core.js:4244:3)
+[21:51:57.324] [WARN] Broken build, fix the error above.
+You may need to refresh the browser.
+[21:51:57.336] [WARN] Could not resolve addon "@chromatic-com/storybook", skipping. Is it installed?
+[21:51:57.342] [WARN] Could not resolve addon "@storybook/addon-vitest", skipping. Is it installed?
+[21:51:57.350] [WARN] Could not resolve addon "@storybook/addon-a11y", skipping. Is it installed?
+[21:51:57.357] [WARN] Could not resolve addon "@storybook/addon-docs", skipping. Is it installed?
