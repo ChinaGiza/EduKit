@@ -1,0 +1,152 @@
+
+┌  Building storybook v11.0.4
+│
+◇  Cleaning outputDir:
+│  [36m../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei[39m
+│
+◇  Loading presets
+│
+◇  Building manager..
+│
+●  Building open services..
+│
+●  Building preview..
+│  [43mVite[49m [36mvite v8.4.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 224 modules transformed.
+rendering chunks...
+computing gzip size...
+│  [43mVite[49m
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/context-C0qIqeS4.png
+│  6.11 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/styling-Bk6zjRzU.png
+│  7.23 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/iframe.html
+│  18.91 kB │ gzip:   5.31 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/docs---vsFbMi.png
+│  27.87 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/share-DGA-UcQf.png
+│  40.76 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/accessibility-W_h2acOZ.png
+│  42.33 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/figma-plugin-CH2hELiO.png
+│  44.24 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/theming-D6WJLNoW.png
+│  44.37 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/testing-cbzR9l9r.png
+│  49.31 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/addon-library-BWUCAmyN.png
+│  467.36 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Header-CzZBVs_w.css
+│  0.50 kB │ gzip:   0.29 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Button-C9QAnAgh.css
+│  0.51 kB │ gzip:   0.28 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Page-R7v0XIE6.css
+│  0.91 kB │ gzip:   0.39 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Avatar-KYFp4Mug.css
+│  16.48 kB │ gzip:   3.03 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/iframe-7HGh1545.css
+│  31.31 kB │ gzip:   5.65 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/iframe-D482T8KB.js
+│  0.04 kB │ gzip:   0.06 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/formatter-L2YTDE3Q-m9wR93On.js
+│  0.28 kB │ gzip:   0.22 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Button-Vc5ZNGDC.js
+│  0.44 kB │ gzip:   0.31 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Header.stories-DO1xu2MB.js
+│  0.82 kB │ gzip:   0.47 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Header-fPirkPi2.js
+│  1.24 kB │ gzip:   0.70 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/rolldown-runtime-Dxh6kD9_.js
+│  1.26 kB │ gzip:   0.69 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Button.stories-CnN2aCi1.js
+│  1.50 kB │ gzip:   0.62 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/preload-helper-DT1md7C8.js
+│  1.84 kB │ gzip:   0.96 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Footer.stories-Bt39KE_H.js
+│  3.08 kB │ gzip:   1.02 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Spinner.stories-CRJYb82l.js
+│  3.15 kB │ gzip:   1.00 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Tabs.stories-5_C0lP_g.js
+│  3.30 kB │ gzip:   1.05 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Pagination.stories-DGLCGX71.js
+│  3.36 kB │ gzip:   0.98 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Avatar.stories-UIBPpIVM.js
+│  3.36 kB │ gzip:   1.09 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Table.stories-DV5RvCM3.js
+│  3.37 kB │ gzip:   1.05 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Switch.stories-CHOPsQHS.js
+│  3.38 kB │ gzip:   1.01 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Radio.stories-BCe_yqi2.js
+│  3.39 kB │ gzip:   1.05 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Icon.stories-DZPbESQ1.js
+│  3.41 kB │ gzip:   1.11 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Checkbox.stories-DQGuggya.js
+│  3.43 kB │ gzip:   1.04 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Breadcrumbs.stories-DH_ZYq7B.js
+│  3.48 kB │ gzip:   1.07 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/SearchBar.stories-B0gz_Wcm.js
+│  3.51 kB │ gzip:   1.05 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Header.stories-2Q9QM0gJ.js
+│  3.53 kB │ gzip:   1.09 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Badge.stories-CDXdXG1h.js
+│  3.55 kB │ gzip:   1.09 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Form.stories-Cn7j6m_L.js
+│  3.58 kB │ gzip:   1.09 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Page.stories-Dm_cW2Ms.js
+│  3.74 kB │ gzip:   1.68 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Tooltip.stories-Ba-52j9q.js
+│  3.80 kB │ gzip:   1.09 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Input.stories-CuD84tHA.js
+│  3.91 kB │ gzip:   1.20 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Modal.stories-XmM3YXaJ.js
+│  3.91 kB │ gzip:   1.20 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Card.stories-OSY9CQGd.js
+│  4.44 kB │ gzip:   1.34 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/FormField.stories-C_9IdIYO.js
+│  4.46 kB │ gzip:   1.34 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Button.stories-aZcrj4YY.js
+│  5.18 kB │ gzip:   1.35 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/render-component-BpzKGQRl.js
+│  10.87 kB │ gzip:   4.15 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/vite-inject-mocker-entry.js
+│  17.37 kB │ gzip:   6.10 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Tokens.stories-BDebcp3A.js
+│  21.06 kB │ gzip:   4.94 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Overview.stories-DiMbqCXC.js
+│  22.12 kB │ gzip:   5.63 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Configure-Bt0dyZQx.js
+│  27.17 kB │ gzip:  11.35 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/matchers-JIUQ3HVY-DgCpSOpV.js
+│  28.75 kB │ gzip:   9.66 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/Color-P2DH5WMN-8tD5e41_.js
+│  30.34 kB │ gzip:  11.45 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/syntaxhighlighter-B2MAAL74-D3s9ryWM.js
+│  75.66 kB │ gzip:  27.13 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/DocsRenderer-VNB4F7I7-DmWNGO8R.js
+│  208.14 kB │ gzip:  65.60 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/axe-CkO-FgLi.js
+│  660.46 kB │ gzip: 188.14 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/blocks-D7UrFsA2.js
+│  695.41 kB │ gzip: 221.98 kB
+│  ../../AppData/Local/Temp/chromatic--12404-adwZ10it6Dei/assets/iframe-B55zqIEh.js
+│  887.87 kB │ gzip: 254.79 kB
+│
+│
+▲  [43mVite[49m [33m[plugin builtin:vite-reporter]
+│  (!) Some chunks are larger than 500 kB after minification. Consider:
+│  - Using dynamic import() to code-split the application
+│  - Use build.rolldownOptions.output.codeSplitting to improve chunking:
+│  https://rolldown.rs/reference/OutputOptions.codeSplitting
+│  - Adjust chunk size limit for this warning via
+│  build.chunkSizeWarningLimit.[39m
+│  [43mVite[49m [32m✓ built in 2.20s[39m
+│
+●  Preview stats written to
+│  [36mC:\Users\Admin\AppData\Local\Temp\chromatic--12404-adwZ10it6Dei\preview-stats.json[39m
+│
+◇  Output directory:
+│  C:/Users/Admin/AppData/Local/Temp/chromatic--12404-adwZ10it6Dei
+│
+└  Storybook build completed successfully
+
