@@ -21,7 +21,9 @@ export const globalTypes = {
 
 export const decorators = [
   (story, context) => {
-    document.documentElement.setAttribute('data-theme', context.globals.theme || 'light');
+    document.documentElement.setAttribute(
+      'data-theme', 
+      context.globals.theme || 'light');
     return story();
   },
 ];
